@@ -786,15 +786,53 @@
                     </div>
                 </div>
                 
-                <div class="title-screen-section">
-                    <h3>Écran titre</h3>
-                    <img src="title_screens/Hollow%20Knight%20Silksong.png" 
-                         alt="Écran titre - Classique" 
-                         class="title-screen-image" 
-                         onclick="openPopup(this)">
+            <div class="title-screen-section">
+                <h3>Écrans titres</h3>
+                <div class="carousel-container">
+                    <button class="carousel-arrow left-arrow" onclick="prevTitleScreen()">←</button>
+                    <div class="carousel-wrapper">
+                        <div class="carousel-track">
+                            
+                    <div class="carousel-item" data-index="0">
+                        <div class="title-screen-label">Classique</div>
+                        <img src="title_screens/Hollow%20Knight%20Silksong.png"  
+                             alt="Écran titre - Classique" 
+                             class="title-screen-image" 
+                             onclick="openPopup(this)">
+                    </div>
+                    
+                    <div class="carousel-item spoiler-item" data-index="1">
+                        <div class="title-screen-label">Après avoir vaincu la Mère Supérieure Soie (Spoiler)</div>
+                        <div class="spoiler-container">
+                            <img src="title_screens/Hollow%20Knight%20Silksong%20%28Apr%C3%A8s%20avoir%20vaincu%20la%20M%C3%A8re%20Sup%C3%A9rieure%20Soie%20-%20spoil%29.png"  
+                                 alt="Écran titre - Après avoir vaincu la Mère Supérieure Soie (Spoiler)" 
+                                 class="title-screen-image blurred" 
+                                 onclick="openPopup(this)">
+                            <button class="spoiler-button" onclick="revealSpoiler(this)">Afficher le spoiler</button>
+                        </div>
+                    </div>
+                    
+                        </div>
+                    </div>
+                    <button class="carousel-arrow right-arrow" onclick="nextTitleScreen()">→</button>
                 </div>
+                <div class="carousel-dots">
+                    <span class="dot" onclick="goToTitleScreen(0)"></span><span class="dot" onclick="goToTitleScreen(1)"></span>
+                </div>
+            </div>
+            
                 
-                
+            <div class="ending-screen-section">
+                <h3>Écran de fin (Spoiler)</h3>
+                <div class="spoiler-container">
+                    <img src="ending_screens/Hollow%20Knight%20Silksong.png"
+                         alt="Écran de fin - Fin (Spoiler)" 
+                         class="ending-screen-image blurred" 
+                         onclick="openPopup(this)">
+                    <button class="spoiler-button" onclick="revealSpoiler(this)">Afficher le spoiler</button>
+                </div>
+            </div>
+            
                 
             </div>
             
